@@ -1,0 +1,26 @@
+# 单机示例。历史来源须另行登记，默认不管理或启动客户端。
+schema_version: 1
+device_id: desk
+preset: workstation
+agents:
+  codex:
+    instances: [default]
+    history: true
+    manage_config: false
+    execute: false
+  dsh:
+    instances: [desktop, sandbox]
+    history: true
+    manage_config: false
+    execute: false
+  agy:
+    instances: [desktop]
+    history: true
+    manage_config: false
+    execute: false
+projects:
+  roots: ["${HOME}/example-projects"]
+features:
+  project_board: true
+  remote_sync: false
+  task_runner: false

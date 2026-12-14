@@ -1,0 +1,19 @@
+# 后续多设备部署的虚构示例，主机代号仅在本示例中生效。
+schema_version: 1
+cluster_id: demo
+devices:
+  desk:
+    roles: [workstation, worker]
+  home:
+    roles: [hub, worker, storage]
+  lab:
+    roles: [compute, worker]
+  edge:
+    roles: [gateway]
+services:
+  robot-mcp: {host: home, access: authenticated}
+  private-hub: {host: home, access: tailnet-only}
+  gateway: {host: edge, enabled: false}
+  sagkv: {host: home, enabled: false}
+  sagkv-embed: {host: lab, enabled: false}
+  sagkv-gateway: {host: edge, enabled: false}

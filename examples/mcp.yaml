@@ -1,0 +1,7 @@
+# 选择安装目标不授予配置写入权。
+schema_version: 1
+mcp:
+  - name: robot
+    targets: all
+  - name: deploy
+    targets: [codex, agy, dsh]

@@ -1,0 +1,14 @@
+# 所有任务默认禁用，主机代号见 topology.yaml。
+schema_version: 1
+timezone: Asia/Singapore
+tasks:
+  - id: daily-review
+    robot: r1-project-claw
+    host: desk
+    cron: "0 23 * * *"
+    enabled: false
+  - id: infrastructure-check
+    robot: r1-infra
+    host: home
+    every: 30m
+    enabled: false

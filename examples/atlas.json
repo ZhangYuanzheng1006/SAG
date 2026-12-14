@@ -1,0 +1,16 @@
+{
+  "project": "atlas",
+  "page": "p14",
+  "board_version": 7,
+  "local_bindings": {"window-24": ["desk", "dsh", "desktop", "s42"]},
+  "events": [
+    {"op": "search", "device": "手机", "evidence": ["A17 功能通过", "用户要求移至右栏"], "gap": "B24 合入待核"},
+    {"op": "submit", "device": "手机", "request": "q17", "target": "r1-project-claw", "action": "verify", "artifact": "B24", "message": "m17"},
+    {"op": "submit", "device": "手机", "request": "q17", "target": "r1-project-claw", "action": "verify", "artifact": "B24", "message": "m17"},
+    {"op": "start", "device": "归属机", "message": "m17", "run": "r17"},
+    {"op": "turn", "device": "平板", "base": "p14", "page": "p15"},
+    {"op": "report", "device": "归属机", "run": "r17", "seq": 1, "status": "succeeded", "receipt": "merge-B24"},
+    {"op": "sync", "device": "电脑", "base": 7, "version": 8, "receipt": "merge-B24", "locator": "window-24"},
+    {"op": "resume", "device": "电脑", "version": 8, "session": ["desk", "dsh", "desktop", "s42"]}
+  ]
+}

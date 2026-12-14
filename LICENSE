@@ -1,0 +1,37 @@
+SAG licensing terms
+
+Copyright (c) 2026 SAG contributors.
+
+The following terms apply by type of material. They do not offer a
+choice of licenses for the same material.
+
+1. Documentation
+
+SAG documentation, including README.md, DESIGN.md, WORKSPACE.md,
+CHANGELOG.md, the text of the guides in docs/ and their original
+diagrams, is licensed under the Creative Commons Attribution-
+NonCommercial 4.0 International license (CC-BY-NC-4.0).
+
+Attribution: SAG contributors, SAG (Super-agent).
+Source: https://github.com/ZhangYuanzheng1006/SAG
+Terms: LICENSES/CC-BY-NC-4.0.txt
+https://creativecommons.org/licenses/by-nc/4.0/
+
+2. Software
+
+SAG software, including source code, executable scripts, tests, build
+files and machine-readable configuration templates (including the YAML
+files in examples/), is licensed under the PolyForm Noncommercial
+License 1.0.0 (PolyForm-Noncommercial-1.0.0).
+
+Required Notice: Copyright (c) 2026 SAG contributors.
+Terms: LICENSES/PolyForm-Noncommercial-1.0.0.txt
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+3. Scope
+
+The full terms of the applicable license govern each material. These
+notices apply to original SAG materials unless stated otherwise.
+Third-party materials and license texts retain their own terms.
+Uses outside the applicable grant require separate permission from
+the relevant rights holders unless otherwise permitted by law.
